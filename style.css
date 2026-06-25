@@ -80,7 +80,12 @@ strong{
     margin-bottom: 30px; 
     color: rgb(255, 255, 255);
 }
-.texte{
+
+.texte {
+    text-align: center; /* Centre le texte horizontalement */
+    display: flex;      /* Utilise flexbox pour aligner le contenu */
+    flex-direction: column; /* Empile les éléments verticalement */
+    align-items: center;    /* Centre les éléments horizontalement dans le conteneur */
     padding: 40px;
 }
 
@@ -107,6 +112,12 @@ strong{
   margin-top: 20px;
   width: 80%;
   height: auto;
+}
+/* Appliquez ceci à la classe de votre image de profil */
+.ckr, .photo {
+    display: block;      /* Permet d'utiliser les marges automatiques */
+    margin-left: auto;   /* Centre horizontalement */
+    margin-right: auto;  /* Centre horizontalement */
 }
 .bout{
     text-decoration: none;
