@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO CHRIS KADIMA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<header>
+    <div class="tete">
+        <div class="logo">CHRIS KADIMA</div>
+        <!-- Bouton Burger -->
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <!-- Menu à basculer -->
+        <nav class="barrenav">
+            <ul class="lien">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">Apropos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    
+    <div class="contenu">
+        <div class="texte">
+            <h1><strong>Chris LUTUMBA</strong> </h1>
+            <p>Développeur frontend & Designer Graphique </p>
+                <a href="apropos.html" class="bout">Apropos de moi</a>
+            
+        </div>
+        <img src="IMG_5381.JPG" alt="CHRIS KADIMA" class="photo">
+    </div>
+
+   <script>
+    function toggleMenu() {
+        const nav = document.querySelector('.barrenav');
+        nav.classList.toggle('active');
+    }
+</script>
+</body>
+</html>

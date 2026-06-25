@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO CHRIS KADIMA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<header>
+    <div class="tete">
+        <div class="logo">CHRIS KADIMA</div>
+        <!-- Bouton Burger -->
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <!-- Menu à basculer -->
+        <nav class="barrenav">
+            <ul class="lien">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">Apropos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    
+    <div class="apropos">
+        <img src="IMG_5381.JPG" alt="CHRIS KADIMA" class="ckr">
+        <div class="vie">
+            <h1>A propos de moi </h1>
+            <p><em>Chris LUTUMBA KADIMA</em> , Développeur frontend / Designer graphique basé à Kinshasa.</p>
+            <p class="his">Passionné par la création de sites web et le design graphique , mon travail consiste
+             à melanger technique et beauté , détenteur d'un diplôme en <em>Imprimerie </em> et actuellement <em> 
+             Etudiant à l'Institut Supérieur de Programmation 
+             et Analyse</em> à Kinshasa dans la faculté de <em>Génie logiciel</em> en première licence seulement en L1
+             j'ai pu avoir une idée générale et amplifier ce que j'avais déjà comme connaissance et maitrise avant 
+             de m'y inscrire , aprés avoir été chef de groupe plusieurs fois j'ai su gérer toute une équipe. Toute ces 
+             notions m'ont aidé à être la personne que je suis aujourd'hui. L’apprentissage ne s’arrête jamais , je suis 
+             toujours à la quête de l'excellence.
+            </p>
+            <div class="option">
+                <a href="CURRICULUM VITAE LUTUMBA KADIMA.pdf" class="cv"    >Télécharger mon CV </a>
+                <a href="#service" class="cv">Mes réalisations</a> 
+            </div>
+            
+        </div>
+    </div>
+
+    <section id="service">
+        <h1 class="titre">Quelques réalisations</h1>
+        <div class="tous">
+
+            <img src="1.jpg" alt="REALISATION" class="rel">
+            <img src="2.jpg" alt="REALISATION" class="rel">
+            <img src="3.jpg" alt="REALISATION" class="rel">
+            <img src="4.jpg" alt="REALISATION" class="rel">
+            <img src="ANNIV BLACK.jpg" alt="REALISATION" class="rel">
+            <img src="ANNIV LINO.jpg" alt="REALISATION" class="rel">
+            <img src="cream.jpg" alt="REALISATION" class="rel">
+            <img src="PEACE.jpg" alt="REALISATION" class="rel">
+            <img src="POCHETTE.jpg" alt="REALISATION" class="rel">
+            <img src="nita.jpg" alt="REALISATION" class="rel">
+            <img src="JUIN MOIS D'EXPLOITS&.jpg" alt="REALISATION" class="rel">
+            <img src="CALKDA2.jpg" alt="REALISATION" class="rel">
+        </div>
+    </section>
+
+   
+
+<section class="ben">
+    <div class="cor">
+        <h4>Chris Kadima</h4>
+        <p>Développeur Frontend</p>
+        <p>Designer Graphique</p>
+    </div>
+    <div class="cor">
+        <h4>Services</h4>
+        <p>Création sites web</p>
+        <p>Affiches</p>
+        <p>Impression</p>
+    </div>
+    <div class="cor">
+        <h4>Contact</h4>
+        <p>0976731949</p>
+        <p>Chriskadima641@gmail.com</p>
+    </div>
+</section>
+<footer>
+    <p>&copy; 2026 CHRIS KADIMA - Tous droits réservés.</p>
+</footer>
+
+<script>
+    function toggleMenu() {
+        const nav = document.querySelector('.barrenav');
+        nav.classList.toggle('active');
+    }
+</script>
+
+</body>
+</html>

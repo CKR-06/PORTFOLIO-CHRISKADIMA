@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTFOLIO CHRIS KADIMA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+<header>
+    <div class="tete">
+        <div class="logo">CHRIS KADIMA</div>
+        <!-- Bouton Burger -->
+        <div class="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <!-- Menu à basculer -->
+        <nav class="barrenav">
+            <ul class="lien">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="apropos.html">Apropos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+    <section id="contact">
+        <div class="contenu">
+ 
+        <form action="envoyer">        
+            <fieldset>
+                <legend>Contactez-nous</legend>
+                <input type="text" placeholder="Votre Nom" required name="nom" autofocus><br>
+                <input type="text" placeholder="Votre prénom" required name="prenom"><br>
+                <input type="email" placeholder="Votre mail " name="email"><br>
+                <input type="text" placeholder="+243 xxx xxx xxx" name="numero"><br>
+                <textarea placeholder="Votre Message" rows="5" required></textarea><br>
+                <a href="resulat.html" class="btn">Envoyer le message</a>
+
+            </fieldset>
+        </form>
+        <img src="WhatsApp Image 2026-04-19 at 17.01.50.jpeg" alt="CODE QR" class="code">
+        </div>
+    </section>
+    
+  </body>  
+  <section class="ben">
+    <div class="cor">
+        <h4>Chris Kadima</h4>
+        <p>Développeur Frontend</p>
+        <p>Designer Graphique</p>
+    </div>
+    <div class="cor">
+        <h4>Services</h4>
+        <p>Création sites web</p>
+        <p>Affiches</p>
+        <p>Impression</p>
+    </div>
+    <div class="cor">
+        <h4>Contact</h4>
+        <p>0976731949</p>
+        <p>Chriskadima641@gmail.com</p>
+    </div>
+</section>
+<footer>
+    <p>&copy; 2026 CHRIS KADIMA - Tous droits réservés.</p>
+</footer>
+
+   <script>
+    function toggleMenu() {
+        const nav = document.querySelector('.barrenav');
+        nav.classList.toggle('active');
+    }
+</script>
+</body>
+</html>
